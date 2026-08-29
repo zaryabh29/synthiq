@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="SynthIQ — noisy work in, clean systems out">
+  <title>SynthIQ — link preview card</title>
+  <desc>1200x630 Open Graph / Twitter card. IMPORTANT: most social crawlers (Facebook,
+  LinkedIn, X) will not render an SVG og:image. Export this to PNG at 1200x630 and point
+  the og:image meta tag at the PNG. Keep this SVG as the editable master.</desc>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap');
+    .display { font-family: Archivo, 'Arial Narrow', Helvetica, sans-serif; font-weight: 800; font-stretch: 112%; }
+    .mono    { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+  </style>
+
+  <defs>
+    <linearGradient id="og-frame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="og-signal" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="og-noise" x1="96" y1="0" x2="470" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5F6878" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#B9C2D0"/>
+    </linearGradient>
+    <linearGradient id="og-clean" x1="700" y1="0" x2="1104" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="og-core" x1="516" y1="470" x2="684" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="og-bloom" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="og-bloom-2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#07090D"/>
+  <ellipse cx="960" cy="120" rx="420" ry="300" fill="url(#og-bloom)"/>
+  <ellipse cx="180" cy="560" rx="420" ry="280" fill="url(#og-bloom-2)"/>
+
+  <!-- The rail: same fixed hairline spine the site uses down its left edge. -->
+  <path d="M96 0V630" stroke="#212833" stroke-width="1"/>
+  <path d="M96 300V470" stroke="#22D3EE" stroke-width="1.5"/>
+
+  <!-- Lockup -->
+  <g transform="translate(96 60)">
+    <rect x="3.5" y="3.5" width="41" height="41" rx="13" fill="none" stroke="url(#og-frame)" stroke-width="2.5"/>
+    <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+          fill="none" stroke="url(#og-signal)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="display" x="60" y="33" font-size="27" letter-spacing="-0.4">
+      <tspan fill="#E8EDF5">SYNTH</tspan><tspan fill="#22D3EE">IQ</tspan>
+    </text>
+  </g>
+
+  <text class="mono" x="96" y="196" fill="#8A94A6" font-size="15" letter-spacing="4.5">AI &amp; SOFTWARE STUDIO</text>
+
+  <text class="display" x="94" y="288" font-size="82" letter-spacing="-2" fill="#E8EDF5">Noisy work in.</text>
+  <text class="display" x="94" y="372" font-size="82" letter-spacing="-2" fill="#E8EDF5">Clean systems <tspan fill="#22D3EE">out.</tspan></text>
+
+  <text class="mono" x="96" y="424" fill="#B9C2D0" font-size="17" letter-spacing="0.2">Websites · AI automation · Python rescue · ML / DL / NLP / CV</text>
+
+  <!-- The signal chain, static. Noise enters, the core resolves it, pulses leave. -->
+  <g>
+    <path d="M96 520L120 478L144 558L168 494L192 570L216 466L240 542L264 506L288 562L312 484L336 534L360 512L384 520L408 478L432 552L456 500L470 520"
+          fill="none" stroke="url(#og-noise)" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M470 520H510" stroke="#2C3542" stroke-width="2.5" stroke-linecap="round"/>
+
+    <rect x="516" y="470" width="168" height="100" rx="18" fill="#0F1319" stroke="url(#og-core)" stroke-width="1.6"/>
+    <rect x="525" y="479" width="150" height="82" rx="11" fill="none" stroke="#212833"/>
+    <g transform="translate(578 486) scale(0.9)">
+      <rect x="3.5" y="3.5" width="41" height="41" rx="13" fill="none" stroke="url(#og-core)" stroke-width="2.8"/>
+      <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+            fill="none" stroke="url(#og-core)" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text class="mono" x="600" y="551" text-anchor="middle" fill="#E8EDF5" font-size="11" font-weight="600" letter-spacing="2.6">SYNTHIQ CORE</text>
+
+    <path d="M684 520H724" stroke="#2C3542" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M724 546V494H784V546H844V494H904V546H964V494H1024V546H1104"
+          fill="none" stroke="url(#og-clean)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+
+  <text class="mono" x="1104" y="196" text-anchor="end" fill="#5F6878" font-size="14" letter-spacing="3">SYNTHIQ.VERCEL.APP</text>
+</svg>

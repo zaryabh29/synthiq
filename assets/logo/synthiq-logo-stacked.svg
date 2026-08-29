@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 88" width="200" height="88" role="img" aria-label="SynthIQ">
+  <title>SynthIQ — stacked lockup</title>
+  <desc>Vertical lockup for square placements: profile pictures, app icons, stamps, merch.</desc>
+  <defs>
+    <linearGradient id="sq-stack-signal" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="sq-stack-frame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".85"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(76 0)">
+    <rect x="3.5" y="3.5" width="41" height="41" rx="13"
+          fill="none" stroke="url(#sq-stack-frame)" stroke-width="2.5"/>
+    <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+          fill="none" stroke="url(#sq-stack-signal)" stroke-width="3.2"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="100" y="76" text-anchor="middle"
+        font-family="Archivo, 'Archivo Expanded', 'Arial Narrow', Helvetica, sans-serif"
+        font-size="25" font-weight="800" font-stretch="112%" letter-spacing="-0.3">
+    <tspan fill="#E8EDF5">SYNTH</tspan><tspan fill="#22D3EE">IQ</tspan>
+  </text>
+</svg>

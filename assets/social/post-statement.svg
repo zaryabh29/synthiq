@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="SynthIQ statement post">
+  <title>SynthIQ — statement post template (1080x1080)</title>
+  <desc>
+    TEMPLATE 1 of 3 — the hook post. Square, works on Instagram, LinkedIn and X.
+
+    WHAT TO EDIT (search for EDIT: in this file)
+      1. EDIT:eyebrow   the small mono line above the headline
+      2. EDIT:body      two lines of supporting copy
+      3. EDIT:handle    your handle or URL
+      4. EDIT:headline  see the sizing note below
+
+    SIZING THE HEADLINE
+      One sentence per line. A sentence that wraps mid-phrase kills the parallel
+      the headline is built on, so pick a size where each line holds.
+      Available width is 904 (1080 less the 88 margins). Archivo at 800 weight
+      and 112% width runs about 10.2 units wide per unit of font-size, so:
+        font-size 86 -> about 8.4 characters per 100 units -> 20 characters fits
+      If your line is longer than about 20 characters, drop the font-size until
+      it fits rather than letting it wrap.
+
+    RULES
+      - Keep the accent on ONE word only. If two words are cyan the emphasis dies.
+      - Do not add a third colour. Cyan or violet, never both in the same headline.
+      - Leave the 88px margin alone; it is what makes the set look like a set.
+      - Fonts are live. Export to PNG (or outline the text) before posting so the
+        typeface travels with the image.
+  </desc>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;display=swap');
+    .display { font-family: Archivo, 'Arial Narrow', Helvetica, sans-serif; font-weight: 800; font-stretch: 112%; }
+    .mono    { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+    .body    { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+  </style>
+
+  <defs>
+    <linearGradient id="p1-frame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="p1-signal" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="p1-rule" x1="88" y1="0" x2="992" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset=".55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="p1-bloom" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p1-bloom-2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="#07090D"/>
+  <ellipse cx="880" cy="180" rx="440" ry="380" fill="url(#p1-bloom)"/>
+  <ellipse cx="140" cy="940" rx="420" ry="340" fill="url(#p1-bloom-2)"/>
+
+  <!-- Rail. The one structural element every post in the set shares. -->
+  <path d="M88 0V1080" stroke="#212833"/>
+  <path d="M88 300V620" stroke="#22D3EE" stroke-width="1.6"/>
+
+  <!-- Lockup -->
+  <g transform="translate(88 88)">
+    <rect x="3.5" y="3.5" width="41" height="41" rx="13" fill="none" stroke="url(#p1-frame)" stroke-width="2.5"/>
+    <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+          fill="none" stroke="url(#p1-signal)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="display" x="60" y="33" font-size="27" letter-spacing="-0.4">
+      <tspan fill="#E8EDF5">SYNTH</tspan><tspan fill="#22D3EE">IQ</tspan>
+    </text>
+  </g>
+
+  <!-- EDIT:eyebrow -->
+  <text class="mono" x="88" y="316" fill="#8A94A6" font-size="19" letter-spacing="5.5">THE POINT OF ALL OF IT</text>
+
+  <!-- EDIT:headline — one sentence per line, one accent word. See the sizing
+       note in <desc> before you make these longer. -->
+  <text class="display" x="86" y="486" font-size="86" letter-spacing="-2" fill="#E8EDF5">Noisy work in.</text>
+  <text class="display" x="86" y="582" font-size="86" letter-spacing="-2" fill="#E8EDF5">Clean systems <tspan fill="#22D3EE">out.</tspan></text>
+
+  <path d="M88 728H992" stroke="url(#p1-rule)" stroke-width="2.5"/>
+
+  <!-- EDIT:body -->
+  <text class="body" x="88" y="796" fill="#B9C2D0" font-size="30">Websites, AI automation and machine learning</text>
+  <text class="body" x="88" y="840" fill="#B9C2D0" font-size="30">systems. Fewer manual hours, lower cost to run.</text>
+
+  <!-- Signal footer: the motif, small. -->
+  <g transform="translate(88 928)">
+    <path d="M0 24C14 24 14 0 36 0C58 0 58 24 72 24L96 24L96 48L132 48L132 24L168 24"
+          fill="none" stroke="#2C3542" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- EDIT:handle -->
+  <text class="mono" x="992" y="1002" text-anchor="end" fill="#5F6878" font-size="20" letter-spacing="3.5">SYNTHIQ.VERCEL.APP</text>
+</svg>

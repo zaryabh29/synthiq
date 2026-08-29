@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="SynthIQ mark">
+  <title>SynthIQ mark — single colour</title>
+  <desc>Single-colour version. Set the fill on the root element via currentColor; use for embroidery, stamps, faxes, one-colour print and dark-on-light placements.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="2.5">
+    <rect x="3.5" y="3.5" width="41" height="41" rx="13"/>
+  </g>
+  <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+        fill="none" stroke="currentColor" stroke-width="3.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

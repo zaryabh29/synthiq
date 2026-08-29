@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="SynthIQ service post">
+  <title>SynthIQ — service post template (1080x1080)</title>
+  <desc>
+    TEMPLATE 2 of 3 — one service per post. The panel is the same faceplate the
+    website uses for its service modules, so a post and the site read as one system.
+
+    WHAT TO EDIT (search for EDIT: in this file)
+      1. EDIT:modnum    MOD 01 / 02 / 03 / 04 — the number is the service, keep it stable
+      2. EDIT:title     the service name, one or two lines
+      3. EDIT:lines     three outcomes. Outcomes, not features.
+      4. EDIT:stack     the tools, mono, separated by a middot
+      5. EDIT:handle    your handle or URL
+
+    THE TITLE'S CHARACTER BUDGET
+      The text starts at x=150 and the panel's inner edge is at x=968, so a line
+      has 780 units to live in. Archivo at 800 weight and 112% width runs about
+      0.58 units per character per unit of font-size, which at font-size 88 means
+      about 15 characters per line. Count them. A longer line does not wrap in
+      SVG — it runs straight off the edge of the image and you will not see it
+      until you export.
+      Longer service name? Drop the font-size instead of adding a third line:
+        16-17 chars -> 80    18-19 chars -> 72    20-22 chars -> 64
+      Keep both lines the same size, and move the second line's y by the same
+      amount you took off the size.
+
+    RULES
+      - One service per post. Two services in one image and neither lands.
+      - The three lines are what the client gets, not what you use. "Root-cause
+        fixes with a test" beats "pytest expertise".
+      - Ticks are mint (#34D399) and only mint; mint never appears in headlines.
+      - Fonts are live. Export to PNG before posting.
+  </desc>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500&amp;display=swap');
+    .display { font-family: Archivo, 'Arial Narrow', Helvetica, sans-serif; font-weight: 800; font-stretch: 112%; }
+    .mono    { font-family: 'IBM Plex Mono', ui-monospace, monospace; }
+    .body    { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+  </style>
+
+  <defs>
+    <linearGradient id="p2-frame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".85"/>
+    </linearGradient>
+    <linearGradient id="p2-signal" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="p2-edge" x1="88" y1="264" x2="992" y2="880" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".55"/>
+    </linearGradient>
+    <radialGradient id="p2-bloom" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1080" height="1080" fill="#07090D"/>
+  <ellipse cx="540" cy="572" rx="520" ry="420" fill="url(#p2-bloom)"/>
+
+  <path d="M88 0V1080" stroke="#212833"/>
+
+  <!-- Lockup -->
+  <g transform="translate(88 88)">
+    <rect x="3.5" y="3.5" width="41" height="41" rx="13" fill="none" stroke="url(#p2-frame)" stroke-width="2.5"/>
+    <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+          fill="none" stroke="url(#p2-signal)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text class="display" x="60" y="33" font-size="27" letter-spacing="-0.4">
+      <tspan fill="#E8EDF5">SYNTH</tspan><tspan fill="#22D3EE">IQ</tspan>
+    </text>
+  </g>
+
+  <!-- Patch cable dropping into the module, same as the site's stage wires. -->
+  <path d="M148 176V264" stroke="#2C3542" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- The faceplate -->
+  <g>
+    <rect x="88" y="264" width="904" height="616" rx="26" fill="#0F1319" stroke="url(#p2-edge)" stroke-width="1.6"/>
+    <rect x="112" y="288" width="856" height="568" rx="16" fill="none" stroke="#212833"/>
+
+    <!-- Jack sockets, top and bottom: this panel is patchable. -->
+    <circle cx="932" cy="308" r="11" fill="#07090D" stroke="#2C3542" stroke-width="2"/>
+    <circle cx="932" cy="308" r="3.5" fill="#22D3EE"/>
+    <circle cx="148" cy="836" r="11" fill="#07090D" stroke="#2C3542" stroke-width="2"/>
+    <circle cx="148" cy="836" r="3.5" fill="#8B5CF6"/>
+
+    <!-- EDIT:modnum -->
+    <text class="mono" x="152" y="352" fill="#22D3EE" font-size="20" letter-spacing="5">MOD 03 · PYTHON DEBUGGING</text>
+
+    <!-- EDIT:title — max 15 characters per line at font-size 88. See the
+         character budget in <desc>; going over runs the line off the canvas. -->
+    <text class="display" x="150" y="460" font-size="88" letter-spacing="-2" fill="#E8EDF5">Broken code,</text>
+    <text class="display" x="150" y="552" font-size="88" letter-spacing="-2" fill="#E8EDF5"><tspan fill="#22D3EE">working</tspan> again.</text>
+
+    <!-- EDIT:lines — three outcomes -->
+    <g class="body" font-size="30" fill="#B9C2D0">
+      <path d="M154 632l11 11 20-24" fill="none" stroke="#34D399" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="206" y="644">Root-cause fixes, with a test so it stays fixed</text>
+
+      <path d="M154 702l11 11 20-24" fill="none" stroke="#34D399" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="206" y="714">Profiling and speed-ups on slow pipelines</text>
+
+      <path d="M154 772l11 11 20-24" fill="none" stroke="#34D399" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="206" y="784">Notebooks turned into code you can schedule</text>
+    </g>
+
+    <!-- EDIT:stack -->
+    <text class="mono" x="206" y="838" fill="#5F6878" font-size="19" letter-spacing="2.5">PYTEST · CPROFILE · PANDAS · AIRFLOW · DOCKER</text>
+  </g>
+
+  <!-- EDIT:handle -->
+  <text class="mono" x="992" y="978" text-anchor="end" fill="#5F6878" font-size="20" letter-spacing="3.5">SYNTHIQ.VERCEL.APP</text>
+</svg>

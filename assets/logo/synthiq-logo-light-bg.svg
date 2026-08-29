@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 48" width="268" height="48" role="img" aria-label="SynthIQ">
+  <title>SynthIQ — horizontal lockup, light backgrounds</title>
+  <desc>For white and light placements: invoices, letterheads, print. Text is live: install Archivo, or outline the text before sending to print.</desc>
+  <defs>
+    <linearGradient id="sq-lockl-signal" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0891B2"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+
+  <g>
+    <rect x="3.5" y="3.5" width="41" height="41" rx="13"
+          fill="none" stroke="#0F1319" stroke-opacity=".55" stroke-width="2.5"/>
+    <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+          fill="none" stroke="url(#sq-lockl-signal)" stroke-width="3.2"
+          stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="60" y="33"
+        font-family="Archivo, 'Archivo Expanded', 'Arial Narrow', Helvetica, sans-serif"
+        font-size="27" font-weight="800" font-stretch="112%" letter-spacing="-0.4">
+    <tspan fill="#0B0E13">SYNTH</tspan><tspan fill="#0891B2">IQ</tspan>
+  </text>
+</svg>

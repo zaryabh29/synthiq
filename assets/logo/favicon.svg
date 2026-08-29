@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="SynthIQ">
+  <title>SynthIQ</title>
+  <defs>
+    <linearGradient id="sq-fav-signal" x1="10" y1="24" x2="38" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <!-- Filled panel so the mark still reads at 16px, where a hairline aperture would disappear. -->
+  <rect width="48" height="48" rx="12" fill="#0F1319"/>
+  <rect x="1" y="1" width="46" height="46" rx="11.5" fill="none" stroke="#22D3EE" stroke-opacity=".28"/>
+  <path d="M9 24C11.8 24 11.8 15 15.6 15C19.4 15 19.4 24 22.2 24L26 24L26 33L32.6 33L32.6 24L39 24"
+        fill="none" stroke="url(#sq-fav-signal)" stroke-width="4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

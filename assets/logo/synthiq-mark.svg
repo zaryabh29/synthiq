@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="SynthIQ mark">
+  <title>SynthIQ mark</title>
+  <desc>A signal enters as a sine wave and exits as a square pulse, inside a module aperture.</desc>
+  <defs>
+    <linearGradient id="sq-mark-signal" x1="9" y1="24" x2="39" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="sq-mark-frame" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity=".85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- module aperture -->
+  <rect x="3.5" y="3.5" width="41" height="41" rx="13"
+        fill="none" stroke="url(#sq-mark-frame)" stroke-width="2.5"/>
+
+  <!-- signal: sine in, square out -->
+  <path d="M9.5 24C12 24 12 15 15.75 15C19.5 15 19.5 24 22 24L26 24L26 32.5L32.25 32.5L32.25 24L38.5 24"
+        fill="none" stroke="url(#sq-mark-signal)" stroke-width="3.2"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
